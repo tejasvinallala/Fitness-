@@ -1,0 +1,281 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* Reset */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+html,
+body,
+#root{
+  width:100%;
+  min-height:100vh;
+}
+
+body{
+  background:#f4f7fc;
+  color:#222;
+  overflow-x:hidden;
+}
+
+/* Layout */
+
+.app-layout{
+  display:flex;
+  min-height:100vh;
+}
+
+.main-content{
+  flex:1;
+  padding:25px;
+  background:#f4f7fc;
+}
+
+/* Sidebar */
+
+.sidebar{
+  width:270px;
+  min-height:100vh;
+  background:linear-gradient(180deg,#0f172a,#1e3a8a,#2563eb);
+  color:white;
+  position:sticky;
+  top:0;
+}
+
+.sidebar a{
+  color:white;
+  text-decoration:none;
+  padding:12px 15px;
+  border-radius:10px;
+  display:flex;
+  align-items:center;
+  gap:12px;
+  transition:.3s;
+}
+
+.sidebar a:hover{
+  background:rgba(255,255,255,.15);
+  transform:translateX(6px);
+}
+
+.sidebar a.active{
+  background:white;
+  color:#0f172a;
+  font-weight:600;
+}
+
+/* Cards */
+
+.card{
+  border:none;
+  border-radius:20px;
+  box-shadow:0 10px 25px rgba(0,0,0,.08);
+  transition:.3s;
+}
+
+.card:hover{
+  transform:translateY(-6px);
+}
+
+/* Buttons */
+
+.btn{
+  border-radius:12px;
+  font-weight:600;
+}
+
+.btn-primary{
+  background:#2563eb;
+  border:none;
+}
+
+.btn-success{
+  border:none;
+}
+
+.btn-danger{
+  border:none;
+}
+
+.btn-warning{
+  border:none;
+}
+
+/* Form */
+
+.form-control,
+.form-select{
+  border-radius:12px;
+  padding:10px;
+}
+
+.form-control:focus,
+.form-select:focus{
+  box-shadow:0 0 8px rgba(37,99,235,.35);
+}
+
+/* Tables */
+
+.table{
+  border-radius:15px;
+  overflow:hidden;
+}
+
+.table thead{
+  background:#2563eb;
+  color:white;
+}
+
+/* Progress */
+
+.progress{
+  height:12px;
+  border-radius:20px;
+}
+
+.progress-bar{
+  border-radius:20px;
+}
+
+/* Badges */
+
+.badge{
+  padding:8px 12px;
+  border-radius:20px;
+}
+
+/* Images */
+
+img{
+  max-width:100%;
+}
+
+/* Footer */
+
+footer{
+  margin-top:30px;
+  padding:15px;
+  text-align:center;
+  color:#666;
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar{
+  width:8px;
+}
+
+::-webkit-scrollbar-thumb{
+  background:#2563eb;
+  border-radius:20px;
+}
+
+::-webkit-scrollbar-track{
+  background:#eee;
+}
+
+/* Dark Mode */
+
+body.dark{
+  background:#121212;
+  color:white;
+}
+
+body.dark .main-content{
+  background:#121212;
+}
+
+body.dark .card{
+  background:#1f1f1f;
+  color:white;
+}
+
+body.dark .table{
+  color:white;
+}
+
+body.dark .table thead{
+  background:#333;
+}
+
+body.dark .form-control,
+body.dark .form-select{
+  background:#2b2b2b;
+  color:white;
+  border:1px solid #555;
+}
+
+body.dark .list-group-item{
+  background:#1f1f1f;
+  color:white;
+  border-color:#333;
+}
+
+body.dark .modal-content{
+  background:#1f1f1f;
+  color:white;
+}
+
+body.dark .btn-light{
+  background:#333;
+  color:white;
+}
+
+body.dark footer{
+  color:#ddd;
+}
+
+/* Light Mode */
+
+body.light{
+  background:#f4f7fc;
+  color:#222;
+}
+
+/* Responsive */
+
+@media(max-width:992px){
+
+.app-layout{
+flex-direction:column;
+}
+
+.sidebar{
+width:100%;
+min-height:auto;
+position:relative;
+}
+
+.main-content{
+padding:15px;
+}
+
+}
+
+@media(max-width:768px){
+
+.card{
+margin-bottom:15px;
+}
+
+h1{
+font-size:28px;
+}
+
+h2{
+font-size:24px;
+}
+
+h3{
+font-size:20px;
+}
+
+.btn{
+font-size:14px;
+}
+
+}
